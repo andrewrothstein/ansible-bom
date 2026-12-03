@@ -1,6 +1,6 @@
 ---
 # defaults file for bom
-bom_ver: 0.6.0
+bom_ver: 0.8.0
 bom_mirror: https://github.com/kubernetes-sigs/bom/releases/download
 bom_arch_map:
   aarch64: arm64
@@ -26,3 +26,21 @@ bom_checksums:
     amd64-linux: sha256:fa7b51268a550631a3e8e55619822c8dbf3417ecbac0703e5edb22935a8e95b7
     # https://github.com/kubernetes-sigs/bom/releases/download/v0.6.0/bom-arm64-linux
     arm64-linux: sha256:1d6d9ffe049ab7c85f28ea15815ca47671375b5446ce4f833d8b1a84db2918a2
+  '0.7.1':
+    # https://github.com/kubernetes-sigs/bom/releases/download/v0.7.1/bom-amd64-darwin
+    amd64-darwin: sha256:549115f58f543955ca5201a7667b30ed3b8542aacecc8e8be7a448a0cbb322e1
+    # https://github.com/kubernetes-sigs/bom/releases/download/v0.7.1/bom-arm64-darwin
+    arm64-darwin: sha256:fdf3d04df4959819c5c181487219762f3c9942f5eeab7eb7dfb9b4180cb72ca3
+    # https://github.com/kubernetes-sigs/bom/releases/download/v0.7.1/bom-amd64-linux
+    amd64-linux: sha256:d8911412e137a6556d5f0260901ebe63ab26bd3e02844e464fa7c43bbef8681d
+    # https://github.com/kubernetes-sigs/bom/releases/download/v0.7.1/bom-arm64-linux
+    arm64-linux: sha256:a1c57ade151c062bcbcfa3e752c3d990f0fbe91efd273e2e84551d7522884b68
+  '0.8.0':
+    # https://github.com/kubernetes-sigs/bom/releases/download/v0.8.0/bom-amd64-darwin
+    amd64-darwin: sha256:796932b2e4c38abbd8a77e8e3399fa912f680134e4ab96a679f0f25ce5e4de15
+    # https://github.com/kubernetes-sigs/bom/releases/download/v0.8.0/bom-arm64-darwin
+    arm64-darwin: sha256:c5e7b875320db4bf37d2d011d5e14caa0194fd5008e3b9fd2e9f4872686d29cb
+    # https://github.com/kubernetes-sigs/bom/releases/download/v0.8.0/bom-amd64-linux
+    amd64-linux: sha256:cafd00b75a8df860fec54d19b9e24fb48556c0848d0abf9e40cd2eabb11a8710
+    # https://github.com/kubernetes-sigs/bom/releases/download/v0.8.0/bom-arm64-linux
+    arm64-linux: sha256:921ad8ecd43b79b6f33122a6e85cb2a663e47b54007f08aceaf4e844a9c007cd
